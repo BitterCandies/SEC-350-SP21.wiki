@@ -30,4 +30,12 @@ The initial setup is as follows:
    * 172.16.200.12
    * root/Ch@mpl@1n!21
 
-The lab begins by configuring rw01. Set the adapter to the proper connection (WAN). Change the hostname to rw01-tao.
+The lab begins by configuring rw01. Set the adapter to the proper connection (WAN). Change the hostname to rw01-tao. rw01 uses Debian. Therefore:
+
+`adduser tao` makes a new user
+
+`usermod -aG sudo tao` gives them admin
+
+`hostnamectl set-hostname rw01-tao` sets the hostname
+
+Then, reboot via `reboot` to make sure all of the settings are permanent.
