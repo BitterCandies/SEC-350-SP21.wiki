@@ -1,5 +1,7 @@
-Lab 1 [[ Routing and DMZ ]]
+# Tao's Tech Journal For SEC-350-SP21
 
-Lab 2 [[ Logging ]]
+### Lab 1 [[ Routing and DMZ ]]
 
-Homework 4 [[ New VyOS Admin & Key Based Authentication ]]
+### Lab 2 [[ Logging ]]
+
+### Homework 4 [[ New VyOS Admin & Key Based Authentication ]]
