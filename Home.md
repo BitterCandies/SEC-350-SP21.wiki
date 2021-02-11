@@ -1,1 +1,1 @@
-[[ Lab 1 - Routing and DMZ ]]
+[[ Lab 1 Routing and DMZ ]]
