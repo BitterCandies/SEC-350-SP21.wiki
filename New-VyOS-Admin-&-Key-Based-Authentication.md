@@ -1,5 +1,7 @@
 This little bit focuses more on VyOS and getting used to using it.
 
+### FW01
+
 In `conf`:
 
 ```
@@ -9,6 +11,8 @@ In `conf`:
 # save
 ```
 This should add a user, and the user will already have admin privileges (the devs removed setting the level).
+
+### VIEWPORTAL
 
 Go to Viewportal and use Putty to login to 192.168.4.32:2222. In the home directory is /.ssh/. Go into /.ssh/ and `ssh-keygen`. Skip entering a file name (it will be called `id_rsa` by default). Enter a passphrase. It will create `id_rsa` and `id_rsa.pub` in /.ssh/. Use scp to move the `id_rsa.pub` to fw01.
 
