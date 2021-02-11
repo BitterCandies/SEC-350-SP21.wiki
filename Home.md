@@ -4,4 +4,4 @@
 
 ### Lab 2 [[ Logging ]]
 
-### Homework 4 [[New VyOS Admin & Key Based Authentication]]
+### Homework 4 [[ New VyOS Admin & Key Based Authentication ]]
