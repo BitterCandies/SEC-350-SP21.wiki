@@ -3,7 +3,7 @@ The initial setup is as follows:
 * fw01-tao
    * WAN/24 - 10.0.17.146
    * DMZ/29 - 172.16.50.2
-   * LAN/24 - 172.16.50.2
+   * LAN/24 - 172.16.150.2
    * vyos/Ch@mpl@1n!21
 * web01-tao
    * DMZ/29 - 172.16.50.3
