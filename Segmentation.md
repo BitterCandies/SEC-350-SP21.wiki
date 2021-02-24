@@ -1,0 +1,1 @@
+This lab begins by configuring WKS01, a basic Windows 10 workstation.
