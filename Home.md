@@ -4,4 +4,10 @@
 
 ### Lab 2 [[ Logging ]]
 
+### Lab 3 [[ Segmentation ]]
+
 ### Homework 4 [[ New VyOS Admin and Key Based Authentication ]]
+
+### Homework 5 [[ Standardizing on Timezone ]]
+
+### Notes [[ VyOS ]]
