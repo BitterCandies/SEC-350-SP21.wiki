@@ -6,6 +6,8 @@
 
 ### Lab 3 [[ Segmentation ]]
 
+### Lab 4 [[ Network Firewalls ]]
+
 ### Homework 4 [[ New VyOS Admin and Key Based Authentication ]]
 
 ### Homework 5 [[ Standardizing on Timezone ]]
