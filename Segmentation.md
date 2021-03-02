@@ -54,3 +54,49 @@ To let Log01 have its access to everything else back (it can just ping FW-MGMT),
 # save
 ```
 
+### FW01
+
+So on here now we gotta add a new static route, this time directing packets to MGMT through the FW-MGMT LAN IP (aka .150.3). In conf:
+
+```
+# set protocols static route 172.16.200.0/28 next-hop 172.16.150.3
+# commit
+# save
+```
+
+### WEB01 and FW01
+
+These both need to reconfigure their logs to send their logs to Log01's new ip. Delete the remote-syslog in log01 to make it clear that there will be new logs in it. 
+
+#### WEB01
+
+In /etc/rsyslog.d/sec350.conf:
+```
+user.notice @172.16.200.10
+authpriv.* @172.16.200.10
+```
+
+and then restart rsyslog.
+
+#### FW01
+
+In 'conf':
+```
+# delete system syslog host 172.16.50.5
+# set system syslog host 172.16.200.10 facility authpriv level info
+# commit
+# save
+```
+
+#### FW-MGMT
+
+In 'conf':
+```
+# set system syslog host 172.16.200.10 facility authpriv level info
+# commit
+# save
+```
+
+### MGMT
+
+Start up and configure MGMT01 (on net adapter MGMT). Hostname, mgmt01-tao, make an admin account called tao-adm. Set IP, 172.16.200.11. Netmask 255.255.255.240. Gateway & DNS, 172.16.200.2.
