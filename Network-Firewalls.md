@@ -158,3 +158,34 @@ Then we work on MGMT to LAN.
 ```
 
 That should allow us to do another 'logger -t', this time testing fw-mgmt's firewalls. And then, on mgmt01, we should be able to browser to web01 and ping google.com.
+
+Setup is currently:
+* fw01-tao
+   * WAN/24 - 10.0.17.146
+   * DMZ/29 - 172.16.50.2
+   * LAN/24 - 172.16.150.2
+   * vyos/Ch@mpl@1n!21
+* web01-tao
+   * DMZ/29 - 172.16.50.3
+   * root/Ch@mpl@1n!21
+* log01-tao
+   * MGMT/28 - 172.16.200.10
+   * root/Ch@mpl@1n!21
+* rw01-tao
+   * WAN/24 - 10.0.17.46
+   * champuser/Ch@mpl@1n!21
+* wks01-tao
+   * LAN/24 - 172.16.150.50
+   * tao/_usualpass_
+* wks-linux-tao
+   * LAN/24 - 172.16.150.51
+* fw-mgmt-tao
+   * LAN/24 - 172.16.150.3
+      * vyos/Ch@mpl@1n!21
+   * MGMT/28 - 172.16.200.2
+* mgmt01-tao
+   * sec350.local - 172.16.200.11
+   * tao/_usualpass_
+* ca_
+   * 172.16.200.12
+   * root/Ch@mpl@1n!21
