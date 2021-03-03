@@ -85,7 +85,7 @@ In the find bar (top right), put in `index="remote-syslog"`. It says `Last 24 Ho
 In `conf`:
 
 ```
-set service ssh listen-address 10.0.17.150
+set service ssh listen-address 10.0.17.146
 commit
 save
 ```
