@@ -1,1 +1,1 @@
-This is a pretty simple homework, just changing all of the timezones. All of the servers and such should use UTC. On CentOS, it's just `sudo timedatectl set-timezone UTC`. Then on VyOS, it's simply `set system system time-zone UTC` in 'conf', although the default is UTC.
+This is a pretty simple homework, just changing all of the timezones. All of the servers and such should use UTC. On CentOS, it's just `sudo timedatectl set-timezone UTC`. Then on VyOS, it's simply `set system time-zone UTC` in 'conf', although the default is UTC.
