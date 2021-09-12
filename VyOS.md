@@ -78,3 +78,20 @@ If LAN-to-WAN has 'default-action drop', then for TCP we'll want to enable packe
 # set firewall name {ex. LAN-to-WAN} rule {ex. 1} action accept
 # set firewall name {LAN-to-WAN} rule {1} state established enable
 ```
+
+### [VRRP](https://docs.vyos.io/en/latest/configuration/highavailability/index.html) (Virtual Router Redundancy Protocol)
+This command requires the interface, vrid, and virtual address.
+```
+# set high-availability vrrp group {group name} vrid {vrid #}
+# set high-availability vrrp group {group name} interface {interface}
+# set high-availability vrrp group {group name} virtual-address {ip/netmask}
+```
+The VRID should be the same across devices, and it's a good idea to make the group name the same too (not sure if that will actually affect the way they interact). Since the point of it is redundancy, the virtual address should be the same across the respective devices too. When this redundancy is set up, there is one more thing you can set to make sure a specific device is prioritized first over the backup device.
+```
+# set high-availability vrrp group {group name} priority {#1-255}
+```
+The priority number should be anywhere from 1 to 255. The higher the number, the higher the priority. In order to check the status of the vrrp's, you can do:
+```
+# run show vrrp
+```
+This should list the vrrp groups, their interfaces, vrids, and their state. Their state is whether that specific device (that the command is run on) is the 'MASTER'. Devices with less priority or not currently being prioritized will be in state 'BACKUP'. 
